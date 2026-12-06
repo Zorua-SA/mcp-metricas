@@ -171,7 +171,7 @@ mcp-metricas/
 ├── pruebas/        aceptacion.mjs
 ├── config.json     puerto, host y dirección del chat de n8n
 ├── SEGURIDAD.md
-├── GUION.md                   ← guion de la exposición
+├── GUION.md        guion de la exposición
 └── README.md
 ```
 
