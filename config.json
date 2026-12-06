@@ -1,0 +1,5 @@
+{
+  "puerto": 3000,
+  "host": "127.0.0.1",
+  "url_chat_n8n": "http://localhost:5678/webhook/7c1f9a2e-8b7d-4c6a-9e1f-2a5b7c9d0e11/chat"
+}

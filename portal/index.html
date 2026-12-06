@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mis métricas · Dashboard personal</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%274%27 fill=%27%233b4fa0%27/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ═════════ INGRESO ═════════ -->
+<section id="login" class="login">
+  <form id="form-login" class="login-card" autocomplete="off">
+    <div class="marca"><span class="logo">◔</span><div><strong>Mis métricas</strong><small>Dashboard personal · MCP</small></div></div>
+    <label>Código de usuario <input id="login-usuario" required maxlength="10" placeholder="U01"></label>
+    <label>PIN <input id="login-pin" type="password" inputmode="numeric" maxlength="8" required placeholder="••••"></label>
+    <button class="btn primario" type="submit">Ingresar</button>
+    <p id="login-error" class="msg error" hidden></p>
+    <p class="ayuda">Datos ficticios de prueba: U01 → PIN 1234 (Laura, Cali) · U02 → PIN 2345 (Andrés, Palmira).</p>
+  </form>
+</section>
+
+<!-- ═════════ APLICACIÓN ═════════ -->
+<div id="app" class="app" hidden>
+  <aside class="menu">
+    <div class="marca"><span class="logo">◔</span><div><strong>Mis métricas</strong><small>Dashboard personal</small></div></div>
+    <nav>
+      <button data-vista="dashboard" class="activo">▦ Dashboard</button>
+      <button data-vista="registros">☰ Registros</button>
+      <button data-vista="importar">⭱ Importar archivo</button>
+      <button data-vista="clima">☁ Actividad y clima</button>
+      <button data-vista="documentos">▤ Documentos</button>
+    </nav>
+    <div class="usuario">
+      <div id="usuario-nombre"></div>
+      <small id="usuario-info"></small>
+      <button id="btn-salir" class="btn enlace">Cerrar sesión</button>
+    </div>
+  </aside>
+
+  <main>
+    <header class="barra">
+      <h1 id="titulo-vista">Dashboard</h1>
+      <div class="barra-der">
+        <span class="mcp-estado" id="mcp-estado" title="Cada dato de esta página llega del servidor MCP">● MCP</span>
+        <button id="btn-chat" class="btn primario">💬 Asistente</button>
+      </div>
+    </header>
+
+    <!-- Filtros comunes de periodo y categoría -->
+    <form id="filtros" class="filtros tarjeta">
+      <label>Periodo
+        <select id="f-periodo">
+          <option value="mes">Este mes</option>
+          <option value="mes-1">Mes anterior</option>
+          <option value="mes-2">Hace dos meses</option>
+          <option value="7">Últimos 7 días</option>
+          <option value="30">Últimos 30 días</option>
+          <option value="90">Últimos 90 días</option>
+          <option value="personalizado">Personalizado…</option>
+        </select>
+      </label>
+      <label class="rango" hidden>Desde <input type="date" id="f-desde"></label>
+      <label class="rango" hidden>Hasta <input type="date" id="f-hasta"></label>
+      <label>Categoría de gasto
+        <select id="f-categoria"><option value="">Todas</option></select>
+      </label>
+      <span class="periodo-texto" id="periodo-texto"></span>
+    </form>
+
+    <!-- DASHBOARD -->
+    <section class="vista" id="v-dashboard">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid2">
+        <div class="tarjeta">
+          <div class="tarjeta-cab"><h2>Gasto por categoría</h2><span class="tool">gastos_por_categoria</span></div>
+          <div id="g-categorias"></div>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-cab"><h2>Tendencia semanal</h2><span class="tool">tendencia_semanal</span></div>
+          <div class="tabs mini" id="tabs-tendencia">
+            <button data-m="gasto" class="activo">Gasto</button><button data-m="horas_estudio">Estudio</button><button data-m="horas_actividad">Actividad</button>
+          </div>
+          <div id="g-tendencia"></div>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="tarjeta">
+          <div class="tarjeta-cab"><h2>Horas de estudio por asignatura</h2><span class="tool">horas_productivas</span></div>
+          <div id="g-asignaturas"></div>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-cab"><h2>Metas del mes</h2><span class="tool">avance_metas</span></div>
+          <div id="metas"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTROS -->
+    <section class="vista" id="v-registros" hidden>
+      <div class="tarjeta">
+        <div class="tarjeta-cab"><h2>Agregar un registro</h2><span class="tool">agregar_registro</span></div>
+        <form id="form-registro" class="form-grid">
+          <label>Fecha<input name="fecha" type="date" required></label>
+          <label>Tipo<select name="tipo" id="r-tipo"><option value="gasto">Gasto ($)</option><option value="estudio">Estudio (horas)</option><option value="actividad">Actividad (horas)</option></select></label>
+          <label>Categoría<input name="categoria" id="r-categoria" list="lista-categorias" required maxlength="60"></label>
+          <label>Valor<input name="valor" type="number" step="any" min="0.1" required id="r-valor" placeholder="Pesos"></label>
+          <label class="ancho">Descripción<input name="descripcion" required minlength="2" maxlength="120"></label>
+          <button class="btn primario" type="submit">Agregar</button>
+        </form>
+        <datalist id="lista-categorias"></datalist>
+        <p class="msg" id="msg-registro" hidden></p>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cab"><h2>Mis registros del periodo</h2><span class="tool">listar_registros</span></div>
+        <div class="filtros">
+          <select id="reg-tipo"><option value="">Todos los tipos</option><option value="gasto">Gastos</option><option value="estudio">Estudio</option><option value="actividad">Actividad</option></select>
+          <button class="btn" id="btn-csv">⭳ CSV</button>
+        </div>
+        <div id="tabla-registros"></div>
+      </div>
+    </section>
+
+    <!-- IMPORTAR -->
+    <section class="vista" id="v-importar" hidden>
+      <div class="tarjeta">
+        <div class="tarjeta-cab"><h2>Importar CSV o Excel</h2><span class="tool">importar_archivo</span></div>
+        <form id="form-importar" class="filtros">
+          <input type="file" id="archivo" accept=".csv,.xlsx" required>
+          <label>Contenido
+            <select id="imp-tipo"><option value="mixto">Mixto (gastos, estudio y actividad)</option><option value="gastos">Solo gastos</option><option value="estudio">Solo estudio</option><option value="actividad">Solo actividad</option></select>
+          </label>
+          <button class="btn primario" type="submit">Validar e importar</button>
+        </form>
+        <p class="msg" id="msg-importar" hidden></p>
+        <p class="ayuda">Formato: columnas <code>fecha, tipo, categoria, descripcion, valor</code>. Si una fila tiene un error, no se importa nada y se indica la fila.
+          Hay archivos de ejemplo en la carpeta <code>importar/</code> del proyecto (válidos y con errores).</p>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cab"><h2>Diccionario de datos</h2><span class="tool">recurso metricas://diccionario-de-datos</span></div>
+        <div id="diccionario" class="doc"></div>
+      </div>
+    </section>
+
+    <!-- CLIMA -->
+    <section class="vista" id="v-clima" hidden>
+      <div class="tarjeta">
+        <div class="tarjeta-cab"><h2>¿El clima cambia mi actividad física?</h2><span class="tool">actividad_y_clima</span></div>
+        <div id="clima-resumen"></div>
+        <div id="clima-dias"></div>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cab"><h2>Clima de un día</h2><span class="tool">clima_del_dia</span></div>
+        <form id="form-clima" class="filtros">
+          <label>Fecha <input type="date" name="fecha" required></label>
+          <label>Ciudad <input name="ciudad" value="Cali" required maxlength="60"></label>
+          <button class="btn primario" type="submit">Consultar</button>
+        </form>
+        <div id="clima-dia"></div>
+      </div>
+    </section>
+
+    <!-- DOCUMENTOS -->
+    <section class="vista" id="v-documentos" hidden>
+      <div class="grid-docs">
+        <div class="tarjeta">
+          <div class="tarjeta-cab"><h2>Documentos</h2><span class="tool">resources/list</span></div>
+          <div id="lista-docs"></div>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-cab"><h2 id="doc-titulo">Selecciona un documento</h2><span class="tool">resources/read</span></div>
+          <div id="doc-contenido" class="doc"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═════════ ASISTENTE ═════════ -->
+  <aside class="chat" id="chat" hidden>
+    <div class="chat-cab"><strong>Asistente</strong><button class="btn enlace" id="btn-cerrar-chat">✕</button></div>
+    <div class="chat-msgs" id="chat-msgs">
+      <div class="m bot">Hola 👋 Pregúntame por tus métricas. Por ejemplo: <em>«¿En qué categoría gasté más en octubre?»</em></div>
+    </div>
+    <form id="form-chat" class="chat-form">
+      <input id="chat-input" placeholder="Escribe tu pregunta…" autocomplete="off" maxlength="500">
+      <button class="btn primario" type="submit">➤</button>
+    </form>
+    <small class="chat-pie">Agente n8n → servidor MCP · las cifras las calcula el servidor</small>
+  </aside>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

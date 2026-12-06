@@ -1,0 +1,23 @@
+{
+  "name": "mcp-metricas-personales",
+  "version": "1.0.0",
+  "description": "Caso 3 · Dashboard de métricas personales — servidor MCP, portal web y automatizaciones (UNIAJC)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/http.js",
+    "stdio": "node src/stdio.js",
+    "reiniciar-datos": "node src/reiniciar.js",
+    "pruebas": "node pruebas/aceptacion.mjs",
+    "inspector": "npx @modelcontextprotocol/inspector node src/stdio.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,14 @@
+fecha,tipo,categoria,descripcion,valor
+2026-12-01,gasto,transporte,Bus a Cali,8400
+2026-12-01,gasto,alimentación,Almuerzo universidad,14500
+2026-12-01,estudio,Seminario de Actualización,Proyecto final MCP,2.5
+2026-12-02,actividad,gimnasio,Rutina de fuerza,1.2
+2026-12-02,gasto,alimentación,Café y pan,6200
+2026-12-02,estudio,Ingeniería de Software I,Entrega de casos de uso,2
+2026-12-03,gasto,transporte,Bus a Cali,8400
+2026-12-03,gasto,servicios,Recarga celular,20000
+2026-12-03,actividad,caminata,Caminata al parque,0.8
+2026-12-04,gasto,alimentación,Mercado semanal,118300
+2026-12-04,estudio,Inglés IV,Preparación examen oral,1.5
+2026-12-05,gasto,entretenimiento,Cine con amigos,22000
+2026-12-05,actividad,ciclismo,Ruta en bicicleta,1.5

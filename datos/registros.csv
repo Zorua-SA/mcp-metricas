@@ -1,0 +1,440 @@
+usuario,fecha,tipo,categoria,descripcion,valor
+U01,2026-09-01,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-09-01,gasto,transporte,Taxi,17200
+U01,2026-09-01,estudio,Inglés IV,Vocabulario,2
+U01,2026-09-01,estudio,Cálculo III,Derivadas parciales,3
+U01,2026-09-01,actividad,caminata,Caminata por el barrio,0.7
+U01,2026-09-02,estudio,Cálculo III,Integrales dobles,1.5
+U01,2026-09-02,estudio,Seminario de Actualización,Guía MCP Vol. 1,0.5
+U01,2026-09-02,actividad,fútbol,Partido con amigos,2.0
+U01,2026-09-03,gasto,alimentación,Mercado semanal,76100
+U01,2026-09-03,gasto,transporte,Taxi,17400
+U01,2026-09-03,gasto,alimentación,Almuerzo,14900
+U01,2026-09-03,estudio,Inglés IV,Preparación oral,2
+U01,2026-09-03,actividad,ciclismo,Recorrido de 9 km,1.0
+U01,2026-09-04,gasto,estudio,Fotocopias,2000
+U01,2026-09-04,gasto,alimentación,Almuerzo,14600
+U01,2026-09-04,estudio,Seminario de Actualización,Guía MCP Vol. 2,1.5
+U01,2026-09-05,gasto,alimentación,Domicilio,29800
+U01,2026-09-05,gasto,entretenimiento,Videojuego,50200
+U01,2026-09-05,gasto,servicios,Plan de celular,45000
+U01,2026-09-05,gasto,servicios,Internet hogar,79000
+U01,2026-09-05,actividad,caminata,Caminata por el barrio,0.9
+U01,2026-09-06,gasto,transporte,Taxi,9200
+U01,2026-09-07,gasto,entretenimiento,Salida con amigos,57400
+U01,2026-09-07,gasto,estudio,Curso en línea,31100
+U01,2026-09-07,estudio,Seminario de Actualización,Lectura de documentación,1.5
+U01,2026-09-07,estudio,Cálculo III,Preparación de parcial,2.5
+U01,2026-09-07,actividad,fútbol,Partido con amigos,2.0
+U01,2026-09-08,gasto,alimentación,Café y pan,4800
+U01,2026-09-08,gasto,entretenimiento,Suscripción streaming,16900
+U01,2026-09-08,estudio,Seminario de Actualización,Proyecto MCP,2.5
+U01,2026-09-09,gasto,estudio,Impresiones,6500
+U01,2026-09-09,estudio,Seminario de Actualización,Guía MCP Vol. 1,2.5
+U01,2026-09-10,gasto,estudio,Libro,76500
+U01,2026-09-10,gasto,alimentación,Mercado semanal,136500
+U01,2026-09-10,estudio,Ingeniería de Software I,Historias de usuario,1
+U01,2026-09-12,gasto,ropa,Zapatos,90900
+U01,2026-09-12,gasto,entretenimiento,Salida con amigos,52100
+U01,2026-09-12,estudio,Ingeniería de Software I,Diagramas UML,2
+U01,2026-09-13,gasto,alimentación,Domicilio,25700
+U01,2026-09-13,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-09-13,estudio,Cálculo III,Derivadas parciales,0.5
+U01,2026-09-13,estudio,Seminario de Actualización,Lectura de documentación,0.5
+U01,2026-09-14,gasto,alimentación,Desayuno,7900
+U01,2026-09-14,gasto,alimentación,Mercado semanal,110700
+U01,2026-09-14,estudio,Seminario de Actualización,Guía MCP Vol. 1,1
+U01,2026-09-15,gasto,alimentación,Desayuno,6700
+U01,2026-09-15,gasto,transporte,Taxi,16900
+U01,2026-09-15,gasto,transporte,Gasolina moto,20300
+U01,2026-09-15,estudio,Bases de Datos II,Repaso de normalización,0.5
+U01,2026-09-15,actividad,caminata,Caminata por el barrio,0.6
+U01,2026-09-16,gasto,alimentación,Almuerzo,16100
+U01,2026-09-16,estudio,Inglés IV,Vocabulario,1.5
+U01,2026-09-16,actividad,ciclismo,Recorrido de 13 km,1.0
+U01,2026-09-17,estudio,Cálculo III,Integrales dobles,1.5
+U01,2026-09-18,estudio,Inglés IV,Preparación oral,1
+U01,2026-09-19,gasto,entretenimiento,Videojuego,42400
+U01,2026-09-19,gasto,entretenimiento,Videojuego,76400
+U01,2026-09-19,estudio,Cálculo III,Preparación de parcial,3
+U01,2026-09-19,estudio,Seminario de Actualización,Lectura de documentación,1
+U01,2026-09-20,gasto,alimentación,Almuerzo,15000
+U01,2026-09-20,actividad,ciclismo,Recorrido de 9 km,0.7
+U01,2026-09-21,gasto,alimentación,Desayuno,8400
+U01,2026-09-21,estudio,Bases de Datos II,Proyecto final,1
+U01,2026-09-22,gasto,transporte,Pasaje MIO,2900
+U01,2026-09-22,gasto,entretenimiento,Videojuego,36200
+U01,2026-09-22,gasto,servicios,Energía,89000
+U01,2026-09-22,estudio,Bases de Datos II,Consultas con JOIN,2
+U01,2026-09-22,estudio,Cálculo III,Taller de ejercicios,2.5
+U01,2026-09-22,actividad,yoga,Sesión de yoga,0.7
+U01,2026-09-23,gasto,servicios,Energía,75500
+U01,2026-09-23,gasto,transporte,Pasaje MIO,2900
+U01,2026-09-23,estudio,Seminario de Actualización,Proyecto MCP,0.5
+U01,2026-09-24,gasto,alimentación,Café y pan,3700
+U01,2026-09-24,gasto,entretenimiento,Salida con amigos,41500
+U01,2026-09-24,estudio,Seminario de Actualización,Guía MCP Vol. 1,3
+U01,2026-09-24,estudio,Inglés IV,Listening practice,1
+U01,2026-09-24,actividad,ciclismo,Recorrido de 16 km,1.2
+U01,2026-09-25,gasto,estudio,Impresiones,5100
+U01,2026-09-25,gasto,alimentación,Mercado semanal,75000
+U01,2026-09-25,gasto,alimentación,Domicilio,36800
+U01,2026-09-25,estudio,Seminario de Actualización,Proyecto MCP,2
+U01,2026-09-25,estudio,Bases de Datos II,Repaso de normalización,1.5
+U01,2026-09-25,actividad,caminata,Caminata por el barrio,0.6
+U01,2026-09-26,gasto,alimentación,Almuerzo,16900
+U01,2026-09-26,estudio,Cálculo III,Preparación de parcial,1.5
+U01,2026-09-26,estudio,Bases de Datos II,Repaso de normalización,1.5
+U01,2026-09-26,actividad,gimnasio,Rutina de fuerza,1.3
+U01,2026-09-27,gasto,alimentación,Mercado semanal,77200
+U01,2026-09-27,actividad,gimnasio,Rutina de fuerza,1.0
+U01,2026-09-28,gasto,alimentación,Domicilio,22000
+U01,2026-09-28,gasto,alimentación,Domicilio,37500
+U01,2026-09-28,estudio,Inglés IV,Writing assignment,1
+U01,2026-09-28,estudio,Seminario de Actualización,Guía MCP Vol. 2,2
+U01,2026-09-28,actividad,ciclismo,Recorrido de 17 km,1.2
+U01,2026-09-29,gasto,servicios,Energía,92100
+U01,2026-09-29,estudio,Inglés IV,Writing assignment,3
+U01,2026-09-29,actividad,gimnasio,Rutina de fuerza,1.0
+U01,2026-09-30,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-09-30,gasto,alimentación,Mercado semanal,82800
+U01,2026-09-30,estudio,Bases de Datos II,Repaso de normalización,2.5
+U01,2026-10-01,gasto,entretenimiento,Videojuego,65400
+U01,2026-10-01,gasto,transporte,Gasolina moto,18300
+U01,2026-10-01,gasto,estudio,Curso en línea,42500
+U01,2026-10-01,estudio,Seminario de Actualización,Guía MCP Vol. 1,2
+U01,2026-10-01,estudio,Bases de Datos II,Consultas con JOIN,1
+U01,2026-10-01,gasto,transporte,Pasaje MIO,2900
+U01,2026-10-01,estudio,Bases de Datos II,Repaso de normalización,2.5
+U01,2026-10-02,gasto,alimentación,Mercado semanal,107000
+U01,2026-10-02,gasto,estudio,Libro,58500
+U01,2026-10-02,estudio,Bases de Datos II,Consultas con JOIN,1.5
+U01,2026-10-02,gasto,alimentación,Almuerzo,15000
+U01,2026-10-02,actividad,ciclismo,Recorrido de 12 km,0.8
+U01,2026-10-03,gasto,alimentación,Desayuno,7200
+U01,2026-10-03,estudio,Cálculo III,Taller de ejercicios,0.5
+U01,2026-10-03,actividad,caminata,Caminata por el barrio,0.7
+U01,2026-10-03,gasto,estudio,Fotocopias,3500
+U01,2026-10-04,actividad,caminata,Caminata por el barrio,0.9
+U01,2026-10-05,gasto,alimentación,Mercado semanal,113900
+U01,2026-10-05,gasto,servicios,Plan de celular,45000
+U01,2026-10-05,gasto,servicios,Internet hogar,79000
+U01,2026-10-05,estudio,Bases de Datos II,Proyecto final,0.5
+U01,2026-10-05,estudio,Inglés IV,Preparación oral,2.5
+U01,2026-10-05,actividad,fútbol,Partido con amigos,1.4
+U01,2026-10-06,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-10-06,estudio,Bases de Datos II,Taller de procedimientos,3
+U01,2026-10-07,estudio,Inglés IV,Preparación oral,2
+U01,2026-10-08,gasto,alimentación,Café y pan,6400
+U01,2026-10-08,gasto,alimentación,Café y pan,6800
+U01,2026-10-08,gasto,transporte,Gasolina moto,21200
+U01,2026-10-08,estudio,Bases de Datos II,Consultas con JOIN,3
+U01,2026-10-09,gasto,alimentación,Domicilio,27000
+U01,2026-10-09,estudio,Seminario de Actualización,Guía MCP Vol. 2,1.5
+U01,2026-10-10,gasto,servicios,Energía,63700
+U01,2026-10-10,gasto,alimentación,Domicilio,37500
+U01,2026-10-10,estudio,Inglés IV,Writing assignment,1
+U01,2026-10-10,estudio,Bases de Datos II,Taller de procedimientos,3
+U01,2026-10-11,gasto,entretenimiento,Salida con amigos,35700
+U01,2026-10-11,gasto,ropa,Camiseta,51200
+U01,2026-10-11,estudio,Seminario de Actualización,Guía MCP Vol. 2,2.5
+U01,2026-10-11,estudio,Cálculo III,Preparación de parcial,2.5
+U01,2026-10-12,gasto,alimentación,Almuerzo,15700
+U01,2026-10-12,gasto,salud,Farmacia,19900
+U01,2026-10-12,gasto,alimentación,Desayuno,7700
+U01,2026-10-12,estudio,Inglés IV,Listening practice,1.5
+U01,2026-10-13,estudio,Seminario de Actualización,Proyecto MCP,1
+U01,2026-10-14,gasto,estudio,Curso en línea,44100
+U01,2026-10-15,estudio,Seminario de Actualización,Guía MCP Vol. 2,3
+U01,2026-10-16,gasto,alimentación,Almuerzo,12200
+U01,2026-10-16,estudio,Bases de Datos II,Repaso de normalización,0.5
+U01,2026-10-16,estudio,Ingeniería de Software I,Diagramas UML,2
+U01,2026-10-17,gasto,alimentación,Café y pan,4100
+U01,2026-10-18,gasto,alimentación,Domicilio,33000
+U01,2026-10-18,gasto,alimentación,Domicilio,33300
+U01,2026-10-18,gasto,servicios,Energía,71100
+U01,2026-10-18,actividad,caminata,Caminata por el barrio,0.5
+U01,2026-10-19,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-10-19,gasto,transporte,Gasolina moto,16200
+U01,2026-10-19,estudio,Inglés IV,Writing assignment,3
+U01,2026-10-20,gasto,ropa,Zapatos,115800
+U01,2026-10-20,estudio,Inglés IV,Vocabulario,3
+U01,2026-10-20,actividad,fútbol,Partido con amigos,1.4
+U01,2026-10-21,estudio,Bases de Datos II,Consultas con JOIN,1.5
+U01,2026-10-22,gasto,servicios,Internet hogar,79000
+U01,2026-10-22,estudio,Bases de Datos II,Repaso de normalización,1.5
+U01,2026-10-22,actividad,ciclismo,Recorrido de 20 km,0.9
+U01,2026-10-23,gasto,alimentación,Mercado semanal,74500
+U01,2026-10-23,estudio,Cálculo III,Taller de ejercicios,0.5
+U01,2026-10-23,estudio,Ingeniería de Software I,Diagramas UML,2.5
+U01,2026-10-24,gasto,alimentación,Café y pan,6700
+U01,2026-10-24,gasto,transporte,Pasaje MIO,2900
+U01,2026-10-24,gasto,ropa,Camiseta,50600
+U01,2026-10-25,gasto,alimentación,Café y pan,4100
+U01,2026-10-25,gasto,salud,Cita médica,33900
+U01,2026-10-25,actividad,caminata,Caminata por el barrio,0.8
+U01,2026-10-26,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-10-26,gasto,salud,Cita médica,31300
+U01,2026-10-26,estudio,Inglés IV,Vocabulario,2
+U01,2026-10-26,estudio,Ingeniería de Software I,Pruebas unitarias,1.5
+U01,2026-10-26,actividad,gimnasio,Rutina de fuerza,0.9
+U01,2026-10-27,gasto,alimentación,Desayuno,5900
+U01,2026-10-27,gasto,estudio,Fotocopias,5300
+U01,2026-10-27,gasto,alimentación,Mercado semanal,75900
+U01,2026-10-27,estudio,Cálculo III,Integrales dobles,2.5
+U01,2026-10-27,estudio,Bases de Datos II,Consultas con JOIN,3
+U01,2026-10-28,gasto,alimentación,Desayuno,7900
+U01,2026-10-28,gasto,alimentación,Mercado semanal,99500
+U01,2026-10-28,estudio,Inglés IV,Listening practice,2
+U01,2026-10-29,gasto,salud,Farmacia,26900
+U01,2026-10-29,estudio,Seminario de Actualización,Guía MCP Vol. 1,3
+U01,2026-10-30,gasto,servicios,Internet hogar,79000
+U01,2026-10-30,estudio,Ingeniería de Software I,Diagramas UML,2
+U01,2026-10-30,actividad,caminata,Caminata por el barrio,0.6
+U01,2026-10-31,gasto,alimentación,Mercado semanal,67500
+U01,2026-10-31,estudio,Seminario de Actualización,Guía MCP Vol. 2,3
+U01,2026-10-31,estudio,Ingeniería de Software I,Historias de usuario,3
+U01,2026-11-01,actividad,gimnasio,Rutina de fuerza,1.4
+U01,2026-11-02,gasto,estudio,Libro,71200
+U01,2026-11-02,gasto,alimentación,Desayuno,5100
+U01,2026-11-02,estudio,Inglés IV,Preparación oral,1
+U01,2026-11-03,gasto,estudio,Fotocopias,4700
+U01,2026-11-03,gasto,salud,Cita médica,32100
+U01,2026-11-03,gasto,estudio,Impresiones,7700
+U01,2026-11-03,estudio,Seminario de Actualización,Proyecto MCP,1.5
+U01,2026-11-03,actividad,gimnasio,Rutina de fuerza,1.3
+U01,2026-11-04,gasto,entretenimiento,Cine,20000
+U01,2026-11-04,gasto,ropa,Zapatos,139600
+U01,2026-11-04,actividad,gimnasio,Rutina de fuerza,1.2
+U01,2026-11-05,gasto,servicios,Internet hogar,79000
+U01,2026-11-05,gasto,servicios,Plan de celular,45000
+U01,2026-11-05,gasto,servicios,Internet hogar,79000
+U01,2026-11-05,estudio,Ingeniería de Software I,Pruebas unitarias,1
+U01,2026-11-05,estudio,Bases de Datos II,Taller de procedimientos,3
+U01,2026-11-06,gasto,transporte,Gasolina moto,24900
+U01,2026-11-07,gasto,alimentación,Desayuno,8200
+U01,2026-11-07,gasto,transporte,Gasolina moto,20900
+U01,2026-11-07,actividad,caminata,Caminata por el barrio,1.0
+U01,2026-11-08,gasto,transporte,Pasaje MIO,2900
+U01,2026-11-08,actividad,caminata,Caminata por el barrio,0.7
+U01,2026-11-09,gasto,transporte,Pasaje MIO,2900
+U01,2026-11-09,gasto,alimentación,Domicilio,27600
+U01,2026-11-09,estudio,Inglés IV,Preparación oral,3
+U01,2026-11-10,gasto,servicios,Plan de celular,45000
+U01,2026-11-10,gasto,alimentación,Café y pan,3600
+U01,2026-11-10,estudio,Ingeniería de Software I,Proyecto en equipo,2
+U01,2026-11-10,actividad,caminata,Caminata por el barrio,0.5
+U01,2026-11-11,gasto,salud,Cita médica,39200
+U01,2026-11-11,estudio,Seminario de Actualización,Lectura de documentación,0.5
+U01,2026-11-11,estudio,Bases de Datos II,Consultas con JOIN,2
+U01,2026-11-12,gasto,alimentación,Desayuno,5000
+U01,2026-11-12,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-11-12,gasto,entretenimiento,Suscripción streaming,16900
+U01,2026-11-12,estudio,Seminario de Actualización,Guía MCP Vol. 1,0.5
+U01,2026-11-12,estudio,Inglés IV,Listening practice,1
+U01,2026-11-13,estudio,Cálculo III,Integrales dobles,3
+U01,2026-11-13,estudio,Ingeniería de Software I,Proyecto en equipo,3
+U01,2026-11-14,gasto,transporte,Taxi,13400
+U01,2026-11-14,gasto,alimentación,Desayuno,7200
+U01,2026-11-14,estudio,Cálculo III,Taller de ejercicios,2.5
+U01,2026-11-14,estudio,Ingeniería de Software I,Historias de usuario,0.5
+U01,2026-11-14,actividad,caminata,Caminata por el barrio,0.6
+U01,2026-11-15,gasto,alimentación,Almuerzo,13500
+U01,2026-11-15,gasto,entretenimiento,Salida con amigos,56200
+U01,2026-11-15,estudio,Cálculo III,Taller de ejercicios,1.5
+U01,2026-11-15,estudio,Seminario de Actualización,Lectura de documentación,3
+U01,2026-11-15,actividad,ciclismo,Recorrido de 8 km,0.7
+U01,2026-11-16,gasto,alimentación,Domicilio,31200
+U01,2026-11-16,gasto,entretenimiento,Suscripción streaming,16900
+U01,2026-11-16,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-11-16,estudio,Bases de Datos II,Repaso de normalización,2
+U01,2026-11-16,estudio,Seminario de Actualización,Guía MCP Vol. 1,2.5
+U01,2026-11-16,actividad,ciclismo,Recorrido de 12 km,1.2
+U01,2026-11-17,gasto,salud,Farmacia,24800
+U01,2026-11-17,gasto,transporte,Recarga tarjeta MIO,20000
+U01,2026-11-17,estudio,Seminario de Actualización,Guía MCP Vol. 2,3
+U01,2026-11-18,gasto,servicios,Energía,80300
+U01,2026-11-18,estudio,Cálculo III,Taller de ejercicios,1.5
+U01,2026-11-19,gasto,alimentación,Almuerzo,14300
+U01,2026-11-19,estudio,Inglés IV,Vocabulario,1.5
+U01,2026-11-19,estudio,Ingeniería de Software I,Historias de usuario,3
+U01,2026-11-20,gasto,estudio,Impresiones,7200
+U01,2026-11-20,gasto,alimentación,Café y pan,6900
+U01,2026-11-20,gasto,alimentación,Desayuno,6300
+U01,2026-11-20,estudio,Seminario de Actualización,Guía MCP Vol. 1,1
+U01,2026-11-21,gasto,alimentación,Desayuno,8400
+U01,2026-11-21,estudio,Inglés IV,Listening practice,1.5
+U01,2026-11-22,estudio,Inglés IV,Writing assignment,0.5
+U01,2026-11-22,actividad,fútbol,Partido con amigos,1.8
+U01,2026-11-23,gasto,transporte,Gasolina moto,17000
+U01,2026-11-23,estudio,Bases de Datos II,Taller de procedimientos,1.5
+U01,2026-11-24,gasto,alimentación,Almuerzo,16800
+U01,2026-11-24,estudio,Inglés IV,Vocabulario,3
+U01,2026-11-24,actividad,gimnasio,Rutina de fuerza,0.9
+U01,2026-11-25,gasto,estudio,Curso en línea,47000
+U01,2026-11-25,gasto,estudio,Fotocopias,1600
+U01,2026-11-25,estudio,Inglés IV,Writing assignment,3
+U01,2026-11-26,gasto,alimentación,Domicilio,35900
+U01,2026-11-26,estudio,Inglés IV,Vocabulario,0.5
+U01,2026-11-26,actividad,fútbol,Partido con amigos,1.5
+U01,2026-11-27,gasto,estudio,Fotocopias,1700
+U01,2026-11-27,estudio,Bases de Datos II,Consultas con JOIN,3
+U01,2026-11-27,actividad,ciclismo,Recorrido de 23 km,0.9
+U01,2026-11-28,gasto,salud,Farmacia,29500
+U01,2026-11-29,gasto,transporte,Gasolina moto,15700
+U01,2026-11-29,gasto,transporte,Pasaje MIO,2900
+U01,2026-11-29,estudio,Bases de Datos II,Taller de procedimientos,2
+U01,2026-11-29,estudio,Inglés IV,Vocabulario,3
+U01,2026-11-29,actividad,ciclismo,Recorrido de 18 km,1.1
+U01,2026-11-30,gasto,alimentación,Desayuno,6000
+U01,2026-11-30,gasto,entretenimiento,Cine,15500
+U01,2026-11-30,estudio,Seminario de Actualización,Guía MCP Vol. 1,2
+U01,2026-12-01,estudio,Cálculo III,Integrales dobles,0.5
+U01,2026-12-01,estudio,Ingeniería de Software I,Historias de usuario,0.5
+U01,2026-12-01,actividad,ciclismo,Recorrido de 11 km,1.4
+U01,2026-12-02,gasto,transporte,Taxi,10200
+U01,2026-12-02,gasto,alimentación,Mercado semanal,135300
+U01,2026-12-02,estudio,Seminario de Actualización,Guía MCP Vol. 2,0.5
+U01,2026-12-03,gasto,alimentación,Desayuno,6100
+U01,2026-12-03,estudio,Cálculo III,Taller de ejercicios,2
+U01,2026-12-03,estudio,Inglés IV,Preparación oral,3
+U01,2026-12-04,gasto,transporte,Gasolina moto,22000
+U01,2026-12-04,estudio,Seminario de Actualización,Guía MCP Vol. 1,2.5
+U01,2026-12-04,actividad,caminata,Caminata por el barrio,0.7
+U01,2026-12-05,gasto,salud,Cita médica,41300
+U01,2026-12-05,gasto,alimentación,Mercado semanal,77000
+U01,2026-12-05,gasto,servicios,Plan de celular,45000
+U01,2026-12-05,gasto,servicios,Internet hogar,79000
+U02,2026-10-01,gasto,entretenimiento,Cine,19500
+U02,2026-10-01,gasto,transporte,Pasaje MIO,2900
+U02,2026-10-02,gasto,entretenimiento,Cine,17300
+U02,2026-10-02,actividad,yoga,Sesión de yoga,0.6
+U02,2026-10-03,gasto,alimentación,Desayuno,8600
+U02,2026-10-03,gasto,transporte,Gasolina moto,19200
+U02,2026-10-04,gasto,ropa,Zapatos,108900
+U02,2026-10-05,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-10-05,gasto,salud,Farmacia,14700
+U02,2026-10-05,gasto,servicios,Plan de celular,45000
+U02,2026-10-05,gasto,servicios,Internet hogar,79000
+U02,2026-10-06,gasto,transporte,Gasolina moto,24400
+U02,2026-10-06,estudio,Seminario de Actualización,Lectura de documentación,3
+U02,2026-10-06,actividad,gimnasio,Rutina de fuerza,1.3
+U02,2026-10-07,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-10-07,estudio,Ingeniería de Software I,Pruebas unitarias,3
+U02,2026-10-07,actividad,gimnasio,Rutina de fuerza,1.1
+U02,2026-10-08,gasto,entretenimiento,Salida con amigos,32500
+U02,2026-10-08,estudio,Cálculo III,Preparación de parcial,1.5
+U02,2026-10-08,estudio,Inglés IV,Vocabulario,3
+U02,2026-10-09,gasto,servicios,Internet hogar,79000
+U02,2026-10-09,estudio,Seminario de Actualización,Guía MCP Vol. 2,1.5
+U02,2026-10-09,estudio,Ingeniería de Software I,Diagramas UML,3
+U02,2026-10-10,gasto,transporte,Pasaje MIO,2900
+U02,2026-10-10,actividad,ciclismo,Recorrido de 19 km,1.0
+U02,2026-10-11,gasto,alimentación,Mercado semanal,109800
+U02,2026-10-12,gasto,transporte,Gasolina moto,22000
+U02,2026-10-12,estudio,Inglés IV,Listening practice,0.5
+U02,2026-10-13,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-10-13,gasto,transporte,Gasolina moto,17400
+U02,2026-10-13,actividad,caminata,Caminata por el barrio,0.8
+U02,2026-10-14,gasto,alimentación,Café y pan,4000
+U02,2026-10-14,gasto,alimentación,Domicilio,28600
+U02,2026-10-14,estudio,Seminario de Actualización,Guía MCP Vol. 1,1.5
+U02,2026-10-14,actividad,fútbol,Partido con amigos,1.1
+U02,2026-10-15,gasto,transporte,Taxi,9400
+U02,2026-10-15,estudio,Cálculo III,Taller de ejercicios,1
+U02,2026-10-16,gasto,entretenimiento,Cine,15300
+U02,2026-10-16,estudio,Ingeniería de Software I,Diagramas UML,0.5
+U02,2026-10-16,actividad,caminata,Caminata por el barrio,0.6
+U02,2026-10-17,estudio,Ingeniería de Software I,Diagramas UML,1
+U02,2026-10-17,actividad,gimnasio,Rutina de fuerza,1.2
+U02,2026-10-18,gasto,transporte,Pasaje MIO,2900
+U02,2026-10-18,actividad,caminata,Caminata por el barrio,0.4
+U02,2026-10-19,gasto,alimentación,Desayuno,7300
+U02,2026-10-19,gasto,alimentación,Mercado semanal,102500
+U02,2026-10-20,gasto,entretenimiento,Videojuego,73300
+U02,2026-10-20,gasto,entretenimiento,Videojuego,53500
+U02,2026-10-20,actividad,ciclismo,Recorrido de 18 km,0.7
+U02,2026-10-21,estudio,Seminario de Actualización,Guía MCP Vol. 2,1.5
+U02,2026-10-22,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-10-22,gasto,transporte,Gasolina moto,21900
+U02,2026-10-22,actividad,fútbol,Partido con amigos,1.7
+U02,2026-10-23,gasto,transporte,Taxi,9900
+U02,2026-10-23,gasto,transporte,Taxi,9800
+U02,2026-10-23,estudio,Ingeniería de Software I,Pruebas unitarias,1
+U02,2026-10-23,actividad,gimnasio,Rutina de fuerza,1.4
+U02,2026-10-24,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-10-24,actividad,fútbol,Partido con amigos,1.8
+U02,2026-10-25,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-10-25,estudio,Bases de Datos II,Proyecto final,0.5
+U02,2026-10-25,actividad,ciclismo,Recorrido de 17 km,0.6
+U02,2026-10-26,gasto,alimentación,Mercado semanal,128600
+U02,2026-10-26,estudio,Inglés IV,Listening practice,2
+U02,2026-10-27,gasto,alimentación,Mercado semanal,69600
+U02,2026-10-28,gasto,transporte,Taxi,15600
+U02,2026-10-28,estudio,Bases de Datos II,Taller de procedimientos,3
+U02,2026-10-28,actividad,ciclismo,Recorrido de 14 km,1.5
+U02,2026-10-29,gasto,alimentación,Almuerzo,17800
+U02,2026-10-29,gasto,transporte,Pasaje MIO,2900
+U02,2026-10-29,estudio,Inglés IV,Preparación oral,1.5
+U02,2026-10-29,actividad,gimnasio,Rutina de fuerza,1.2
+U02,2026-10-30,gasto,alimentación,Almuerzo,15800
+U02,2026-10-31,estudio,Ingeniería de Software I,Proyecto en equipo,1
+U02,2026-10-31,actividad,ciclismo,Recorrido de 20 km,1.5
+U02,2026-11-01,actividad,caminata,Caminata por el barrio,0.5
+U02,2026-11-02,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-11-03,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-11-03,gasto,alimentación,Almuerzo,15900
+U02,2026-11-03,estudio,Cálculo III,Preparación de parcial,1
+U02,2026-11-03,actividad,gimnasio,Rutina de fuerza,1.5
+U02,2026-11-04,gasto,estudio,Fotocopias,3700
+U02,2026-11-04,estudio,Ingeniería de Software I,Historias de usuario,2
+U02,2026-11-04,estudio,Cálculo III,Preparación de parcial,0.5
+U02,2026-11-05,gasto,ropa,Camiseta,34000
+U02,2026-11-05,gasto,servicios,Plan de celular,45000
+U02,2026-11-05,gasto,servicios,Internet hogar,79000
+U02,2026-11-05,estudio,Ingeniería de Software I,Historias de usuario,1
+U02,2026-11-05,estudio,Inglés IV,Writing assignment,3
+U02,2026-11-06,actividad,caminata,Caminata por el barrio,0.5
+U02,2026-11-07,gasto,alimentación,Domicilio,25200
+U02,2026-11-07,actividad,caminata,Caminata por el barrio,0.8
+U02,2026-11-08,gasto,transporte,Taxi,16500
+U02,2026-11-08,estudio,Ingeniería de Software I,Diagramas UML,1.5
+U02,2026-11-08,estudio,Bases de Datos II,Consultas con JOIN,1.5
+U02,2026-11-08,actividad,ciclismo,Recorrido de 12 km,1.2
+U02,2026-11-09,gasto,alimentación,Café y pan,4400
+U02,2026-11-09,estudio,Cálculo III,Integrales dobles,2.5
+U02,2026-11-10,gasto,estudio,Curso en línea,51400
+U02,2026-11-10,estudio,Bases de Datos II,Proyecto final,1
+U02,2026-11-10,estudio,Inglés IV,Preparación oral,2
+U02,2026-11-11,gasto,transporte,Recarga tarjeta MIO,20000
+U02,2026-11-11,estudio,Seminario de Actualización,Proyecto MCP,1
+U02,2026-11-12,estudio,Inglés IV,Vocabulario,0.5
+U02,2026-11-13,gasto,transporte,Gasolina moto,18500
+U02,2026-11-13,gasto,estudio,Fotocopias,3300
+U02,2026-11-14,gasto,alimentación,Café y pan,6700
+U02,2026-11-15,gasto,alimentación,Mercado semanal,108800
+U02,2026-11-15,gasto,transporte,Taxi,16100
+U02,2026-11-15,actividad,caminata,Caminata por el barrio,0.6
+U02,2026-11-16,gasto,transporte,Taxi,15100
+U02,2026-11-16,estudio,Seminario de Actualización,Proyecto MCP,1
+U02,2026-11-17,gasto,alimentación,Mercado semanal,125400
+U02,2026-11-17,gasto,transporte,Taxi,10900
+U02,2026-11-18,gasto,transporte,Taxi,13400
+U02,2026-11-18,actividad,caminata,Caminata por el barrio,0.9
+U02,2026-11-19,estudio,Ingeniería de Software I,Proyecto en equipo,1.5
+U02,2026-11-19,estudio,Inglés IV,Listening practice,3
+U02,2026-11-20,gasto,alimentación,Almuerzo,17400
+U02,2026-11-21,actividad,fútbol,Partido con amigos,1.5
+U02,2026-11-22,gasto,ropa,Zapatos,147700
+U02,2026-11-22,actividad,ciclismo,Recorrido de 8 km,1.6
+U02,2026-11-23,gasto,alimentación,Domicilio,33900
+U02,2026-11-23,estudio,Ingeniería de Software I,Diagramas UML,2
+U02,2026-11-23,actividad,caminata,Caminata por el barrio,1.0
+U02,2026-11-24,estudio,Seminario de Actualización,Lectura de documentación,3
+U02,2026-11-26,gasto,ropa,Zapatos,123800
+U02,2026-11-27,gasto,alimentación,Almuerzo,17500
+U02,2026-11-27,actividad,gimnasio,Rutina de fuerza,1.4
+U02,2026-11-28,gasto,alimentación,Mercado semanal,127700
+U02,2026-11-29,estudio,Seminario de Actualización,Lectura de documentación,2.5
+U02,2026-11-30,gasto,entretenimiento,Suscripción streaming,16900
+U02,2026-11-30,gasto,alimentación,Café y pan,6200

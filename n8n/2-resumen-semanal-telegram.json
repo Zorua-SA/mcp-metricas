@@ -1,0 +1,280 @@
+{
+  "name": "Resumen semanal por Telegram (domingos)",
+  "nodes": [
+    {
+      "id": "a21bbf9f-0c5d-4acc-b1e6-c4e3366cbe7b",
+      "name": "Cada domingo 7 p. m.",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                0
+              ],
+              "triggerAtHour": 19,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "0eff0d83-88bc-4565-a3c8-2c285d0a6b1b",
+      "name": "Probar ahora (manual)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -180
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "57cb2e82-d789-4534-9c52-9ffd54a1ab2d",
+      "name": "Configuración",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// ⚙️ CONFIGURACIÓN: cambia estos valores\nconst usuario = \"U01\";          // código del usuario dueño del resumen\nconst pin = \"1234\";             // su PIN (los datos personales solo salen con identificación)\nconst telegram_chat_id = \"PON_AQUI_TU_CHAT_ID\"; // ver README, paso de Telegram\n\n// Periodo: los últimos 7 días, terminando hoy (hora de Colombia)\nconst hoy = new Date(new Date().toLocaleString(\"en-US\", { timeZone: \"America/Bogota\" }));\nconst f = (d) => d.toLocaleDateString(\"sv-SE\");\nconst desde = new Date(hoy); desde.setDate(desde.getDate() - 6);\nreturn [{ json: { usuario, pin, telegram_chat_id, desde: f(desde), hasta: f(hoy), mes: f(hoy).slice(0, 7) } }];"
+      }
+    },
+    {
+      "id": "fa227e8c-fe93-465e-8167-7207ab66a540",
+      "name": "Iniciar sesión",
+      "type": "@n8n/n8n-nodes-langchain.mcpClient",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "serverTransport": "httpStreamable",
+        "endpointUrl": "http://127.0.0.1:3000/mcp",
+        "authentication": "none",
+        "tool": {
+          "__rl": true,
+          "mode": "id",
+          "value": "iniciar_sesion"
+        },
+        "inputMode": "json",
+        "jsonInput": "={{ JSON.stringify({ usuario: $('Configuración').first().json.usuario, pin: $('Configuración').first().json.pin }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "e013e30a-005d-4220-91e8-a565b69a8068",
+      "name": "Resumen de la semana",
+      "type": "@n8n/n8n-nodes-langchain.mcpClient",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "serverTransport": "httpStreamable",
+        "endpointUrl": "http://127.0.0.1:3000/mcp",
+        "authentication": "none",
+        "tool": {
+          "__rl": true,
+          "mode": "id",
+          "value": "resumen_periodo"
+        },
+        "inputMode": "json",
+        "jsonInput": "={{ JSON.stringify({ token: $('Iniciar sesión').first().json.structuredContent.token, desde: $('Configuración').first().json.desde, hasta: $('Configuración').first().json.hasta }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "70137ad7-6b64-496a-b39e-ea7650448398",
+      "name": "Gastos por categoría",
+      "type": "@n8n/n8n-nodes-langchain.mcpClient",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "serverTransport": "httpStreamable",
+        "endpointUrl": "http://127.0.0.1:3000/mcp",
+        "authentication": "none",
+        "tool": {
+          "__rl": true,
+          "mode": "id",
+          "value": "gastos_por_categoria"
+        },
+        "inputMode": "json",
+        "jsonInput": "={{ JSON.stringify({ token: $('Iniciar sesión').first().json.structuredContent.token, desde: $('Configuración').first().json.desde, hasta: $('Configuración').first().json.hasta }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "4c6f4ed2-a02c-4c50-a535-0ab2353ee597",
+      "name": "Avance de metas",
+      "type": "@n8n/n8n-nodes-langchain.mcpClient",
+      "typeVersion": 1.1,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "serverTransport": "httpStreamable",
+        "endpointUrl": "http://127.0.0.1:3000/mcp",
+        "authentication": "none",
+        "tool": {
+          "__rl": true,
+          "mode": "id",
+          "value": "avance_metas"
+        },
+        "inputMode": "json",
+        "jsonInput": "={{ JSON.stringify({ token: $('Iniciar sesión').first().json.structuredContent.token, mes: $('Configuración').first().json.mes }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "d2f078d5-fcb4-495c-bea6-2974c26cbb9e",
+      "name": "Armar mensaje",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Arma el mensaje con el texto que devolvió cada herramienta del servidor MCP.\n// No calcula nada: las cifras ya vienen calculadas por el servidor.\nconst cfg = $('Configuración').first().json;\nconst texto = (nodo) => ($(nodo).first().json.content || []).map((c) => typeof c.text === \"string\" ? c.text : JSON.stringify(c.text)).join(\"\\n\");\nconst nombre = $('Iniciar sesión').first().json.structuredContent.nombre;\nconst mensaje = [\n  `📊 Resumen semanal de ${nombre}`,\n  `Del ${cfg.desde} al ${cfg.hasta}`,\n  \"\",\n  texto('Resumen de la semana'),\n  \"\",\n  texto('Gastos por categoría'),\n  \"\",\n  texto('Avance de metas'),\n].join(\"\\n\");\nreturn [{ json: { chat_id: cfg.telegram_chat_id, mensaje } }];"
+      }
+    },
+    {
+      "id": "7f17e9fd-9952-4778-b0ec-87da9d42e9d5",
+      "name": "Enviar por Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1540,
+        0
+      ],
+      "webhookId": "89155d6e-6344-4917-b530-06790d148cde",
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ $json.mensaje }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Cada domingo 7 p. m.": {
+      "main": [
+        [
+          {
+            "node": "Configuración",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Configuración": {
+      "main": [
+        [
+          {
+            "node": "Iniciar sesión",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Iniciar sesión": {
+      "main": [
+        [
+          {
+            "node": "Resumen de la semana",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resumen de la semana": {
+      "main": [
+        [
+          {
+            "node": "Gastos por categoría",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gastos por categoría": {
+      "main": [
+        [
+          {
+            "node": "Avance de metas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Avance de metas": {
+      "main": [
+        [
+          {
+            "node": "Armar mensaje",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Armar mensaje": {
+      "main": [
+        [
+          {
+            "node": "Enviar por Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Probar ahora (manual)": {
+      "main": [
+        [
+          {
+            "node": "Configuración",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Bogota"
+  },
+  "pinData": {}
+}
