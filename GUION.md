@@ -2,6 +2,64 @@
 
 Reto 3 · Seminario de Actualización · UNIAJC · diciembre de 2026
 
+## Sustentación del miércoles 9 de diciembre, 6:00 p. m. (Teams)
+
+El profesor pidió cuatro cosas, en este orden: qué problema resuelve y qué hizo cada uno, cómo se importa un CSV, cómo se maneja una fila inválida y cómo se verifica que el tablero y el asistente dan el mismo total con el mismo filtro. Esta demo de unos 7 minutos cubre exactamente eso; el guion largo queda como respaldo si pide más.
+
+**Antes de la llamada:** cierra Claude Desktop desde el ícono junto al reloj (Quit), detén el servidor (Ctrl + C), ejecuta `npm.cmd run reiniciar-datos` y vuelve a `npm.cmd start`. Así la base queda limpia y las cifras salen iguales a las de esta tabla.
+
+| Momento | Filtro en el tablero | Cifra esperada |
+| --- | --- | --- |
+| Antes de importar | Este mes (1–9 dic), Todas | Gasto total $415.900 |
+| Después de importar `gastos-diciembre.csv` | Este mes, Todas | Gasto total $458.300 |
+| Después de `error-fecha.csv` (rechazado) | Este mes, Todas | Sigue en $458.300 |
+| Comprobación extra | Hace dos meses (octubre), alimentación | Gasto en alimentación $768.800 |
+
+En el chat usa siempre fechas exactas («del 1 al 9 de diciembre de 2026», «en octubre de 2026»), no «esta semana», para que el asistente use el mismo periodo que el filtro del tablero.
+
+### 1. Problema y roles (1,5 min)
+
+*«El problema: una persona tiene sus gastos, horas de estudio y ejercicio regados en extractos, hojas de cálculo y notas, y no sabe en qué se le va el dinero ni el tiempo. La solución junta todo en un solo lugar, lo muestra en un tablero y deja preguntarle a un asistente en lenguaje natural. Lo importante: las cifras las calcula el servidor MCP, no la IA, por eso el tablero y el asistente siempre coinciden.»*
+
+| Integrante | Rol | Qué hizo |
+| --- | --- | --- |
+| (nombre) | Servidor MCP | Las 13 herramientas, 4 recursos y 2 prompts; validaciones de importación y sesión con PIN (`src/`) |
+| (nombre) | Interfaz web | Portal: tablero, filtros, registros, importar, clima, documentos y chat (`portal/`) |
+| (nombre) | Asistente y automatización | Agente de n8n con Gemini y el resumen semanal por Telegram (`n8n/`) |
+| (nombre) | Datos, documentos y calidad | Datos de ejemplo, documentos, 18 pruebas automáticas, README y seguridad (`datos/`, `documentos/`, `pruebas/`) |
+
+Si trabajaste solo: *«Lo hice solo, cubriendo los cuatro roles de la ficha»*, y nombra los cuatro en una frase.
+
+### 2. Importar un CSV (1,5 min)
+
+1. Inicia sesión con **U01 / 1234**. En el tablero, con **Este mes** y **Todas**, señala **Gasto total $415.900**.
+2. Ve a **Importar** y sube `gastos-diciembre.csv`. Debe decir **6 insertados, 0 duplicados**.
+3. Vuelve al tablero: ahora dice **$458.300**.
+4. Sube el mismo archivo otra vez: **0 insertados, 6 duplicados**.
+
+*«El servidor lee el archivo, valida cada fila contra el diccionario de datos y guarda solo lo nuevo. Si subo el mismo archivo dos veces no se duplica nada.»*
+
+### 3. Fila inválida (1,5 min)
+
+1. En **Importar**, sube `error-fecha.csv`.
+2. Debe salir: **Archivo rechazado (2 filas con error; no se importó nada)**, con **Fila 4: fecha "2026-13-02" no es válida** y **Fila 5: valor "dos horas" no es un número**.
+3. Vuelve al tablero: sigue en **$458.300**.
+
+*«Si una sola fila está mal, se rechaza el archivo completo y se dice en qué fila y por qué, para que el usuario corrija y vuelva a subirlo. Así nunca quedan datos a medias.»*
+
+### 4. Mismo total, mismo filtro (2 min)
+
+1. En el tablero, con **Este mes** y **Todas**, señala el texto del periodo y **Gasto total $458.300**.
+2. En el chat pregunta: *«¿Cuánto gasté en total del 1 al 9 de diciembre de 2026?»* Debe responder **$458.300**.
+3. Cambia el filtro a **Hace dos meses** (octubre) y la categoría a **alimentación**: **Gasto en alimentación $768.800**.
+4. En el chat pregunta: *«¿Cuánto gasté en alimentación en octubre de 2026?»* Debe responder **$768.800**.
+
+*«Coinciden porque el tablero y el asistente llaman la misma herramienta del servidor con el mismo periodo. Además, una de las 18 pruebas automáticas lo comprueba: el resumen, las categorías y la tendencia dan el mismo total.»* Si hay tiempo, muestra `npm.cmd run pruebas` con el resultado 18 de 18.
+
+### Cierre (0,5 min)
+
+*«En resumen: importamos con validación, rechazamos filas inválidas diciendo dónde está el error, y el tablero y el asistente coinciden porque los dos usan el mismo servidor MCP. Gracias, profe.»*
+
 ## Cómo abrir todo
 
 1. **PowerShell 1 (servidor del proyecto):**
